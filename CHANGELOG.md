@@ -13,6 +13,9 @@ version.
   recent valid reports where it resolves them slowly. Its chart, its sort,
   the program page's header and the CSV's `valid_reports_90d` follow; the
   API's `resolved_90d` and `accepted_90d` are unchanged.
+- A published read-only copy's `robots.txt` lets link previews (X, Facebook,
+  LinkedIn, Slack, Discord, Telegram, WhatsApp) read filtered lists and
+  searches, so a shared link to one shows its preview.
 
 ## v1.7.0 (2026-12-11)
 
